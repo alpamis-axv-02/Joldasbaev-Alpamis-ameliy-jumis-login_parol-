@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="11-misal"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:08:07 "/>
+        <attribute name="created" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAzOjI0OjMyICI7MjQxNg=="/>
+        <attribute name="edited" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAzOjQwOjAxICI7MTsyNTE4"/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwMzowODowNyAiOzM7MjQ5NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, u, s" type="String" array="False" size=""/>
+            <assign variable="s" expression="&quot;awa&quot;"/>
+            <while expression="s=&quot;awa&quot;">
+                <output expression="&quot;Login kiritin:&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;Parol kiritin:&quot;" newline="True"/>
+                <input variable="u"/>
+                <if expression="u=&quot;2012&quot;  and  a=&quot;Alpamis&quot;">
+                    <then>
+                        <output expression="&quot;Duris saytqa qosh kelipsiz&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Keshiresiz sizdin parol yaki logininiz qate bolgan&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Jane kirgizesizbe&quot;" newline="True"/>
+                <input variable="s"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
